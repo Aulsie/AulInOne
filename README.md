@@ -89,8 +89,8 @@ Don't like a shortcut? Every tool has a **Shortcut** button to change it.
 ## Good to know
 
 - **Closing the window doesn't quit.** The app waits by the clock (bottom right) so your shortcuts keep working. Right-click its icon and choose **Exit** to quit.
-- **New versions find you.** The app tells you when there's an update. Click to download and restart. Your stuff stays.
-- **Your stuff stays on your PC.** Nothing about you is sent anywhere. The app only goes online to check GitHub for updates, and you can switch that off.
+- **Updates are required.** When a new version is out, the app pauses until you update it. Click to download and restart. Your notes, clipboard, screenshots and settings stay. Without internet, it keeps working.
+- **Your stuff stays on your PC.** Nothing about you is sent anywhere. The app only goes online to check GitHub for updates.
 - **Careful with passwords.** Clipboard history is not encrypted. Pause recording (from the icon by the clock) before copying secrets.
 
 ## A few limits
